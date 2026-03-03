@@ -1,0 +1,680 @@
+.msgcontainer {padding-top: 20px;}
+.scenariotable .topictable_col1,.scenariotable .topictable_col2,.scenariotable .topictable_col3,.scenariotable .topictable_col4,.scenariotable .topictable_col5,.scenariotable .topictable_col6{width: 15%;}
+.scenariotable .topictable_col7{width: 10%;}
+.scenariotable .topictable_col7 a.actionicon {padding: 0.375rem 0.75rem;}
+.scenariotable .topictable_row .topictable_col4 i {color: #0D65AF !important;}
+.scenariotable .topictable_col7 a.actionicon:hover {background: rgba(0, 186, 255, .15);border-radius: 8px;color: #0d65af !important;padding: 0.375rem 0.75rem;}
+.pitchsubmissiontable .topictable_col1{width:22%;}
+.pitchsubmissiontable .topictable_col2{width:11%;}
+.pitchsubmissiontable .topictable_col3, .pitchsubmissiontable .topictable_col4, .pitchsubmissiontable .topictable_col5{width:20%;}
+.pitchsubmissiontable .topictable_col6{width:7%;}
+.pitchsubmissiontable .submitted{
+	color: #35C595 !important;
+	font-size: 15px;
+	font-style: normal;
+	font-weight: 400 !important;
+	line-height: normal;
+}
+.pitchsubmissiontable .notsubmitted{
+	color: #969696 !important;
+	font-size: 15px;
+	font-style: normal;
+	font-weight: 400 !important;
+	line-height: normal;
+}
+.pitchsubmissiontable span.good{
+	border-radius: 10px;
+	background: #F2A93B;
+	padding: 2px 8px;
+	color: #FFF;
+	text-align: center;
+	font-family: Inter;
+	font-size: 13px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 16px;
+}
+.pitchsubmissiontable span.great{
+	border-radius: 10px;
+	background: #35C595;
+	padding: 2px 8px;
+	color: #FFF;
+	text-align: center;
+	font-family: Inter;
+	font-size: 13px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 16px;
+}
+.pitchsubmissiontable span.poor{
+	border-radius: 10px;
+	background: #F4604B;
+	padding: 2px 8px;
+	color: #FFF;
+	text-align: center;
+	font-family: Inter;
+	font-size: 13px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 16px;
+}
+.pitchsubmissiontable .scenario span{
+	color: #000;
+font-family: Inter;
+font-size: 15px;
+font-style: normal;
+font-weight: 400;
+line-height: 22px; /* 146.667% */
+}
+.pitchsubmissiontable .textsubmission a,.pitchsubmissiontable .feedback a{
+color: #3C3C3C !important;
+font-family: Inter;
+font-size: 15px;
+font-style: normal;
+font-weight: 400 !important;
+line-height: 22px; /* 146.667% */
+text-decoration-line: underline !important;
+text-decoration-style: solid;
+text-decoration-skip-ink: none;
+text-decoration-thickness: auto;
+text-underline-offset: auto;
+text-underline-position: from-font;
+}
+.pitchsubmissiontable .topictable_row .avatar{
+	width:40px;
+	height:40px;
+	border-radius:100px;
+}
+.pitchsubmissiontable .mtv_user{
+	color: #000 !important;
+	font-size: 15px !important;
+	font-style: normal !important;
+	font-weight: 400 !important;
+	line-height: 22px; /* 146.667% */
+	text-decoration-line: underline !important;
+	text-decoration-style: solid !important;
+	text-decoration-skip-ink: none;
+	text-decoration-thickness: auto !important;
+	text-underline-offset: auto;
+	text-underline-position: from-font;
+}
+.studentsubmissionbefore .container,
+.studentsubmissionafter .container {
+  max-width: 1200px;
+  display: flex;
+  gap: 20px;
+  border-radius: 8px;
+  border: 1px solid #ebeff4;
+  background: #fff;
+  padding: 20px;
+}
+.scenario-section h5,.email-section-content-after h5{color: #333;font-weight:500;}
+.scenario-section h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #333;
+}
+.email-section {width: 65%;}
+
+
+
+.email-section input[type="text"],
+.email-section textarea {
+  width: 100%;
+  padding: 10px;
+  color: #969696;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px;
+  border-radius: 4px;
+  border: 1px solid #00baff;
+  background: #fdfcfc;
+}
+.email-section textarea {
+  overflow: hidden;
+  resize: none;
+}
+.scenario-section {
+  padding: 20px;
+  padding-top: 0px;
+  border: 1px solid #e3e8ef;
+  border-top: none;
+  border-right: none;
+  border-bottom: none;
+  padding-right: 0px;
+  width: 32%;
+}
+
+.studentsubmissionafter .email-section-content p {
+  color: #969696;
+  font-family: Inter;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px;
+}
+.email-section-content-after {
+  gap: 0px !important;
+}
+
+.email-section-content,
+.email-section-content-after {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+.studentsubmissionafter .email-section-content,
+.studentsubmissionafter .email-section-content-after {
+  padding-left: 25px;
+  padding-right: 25px;
+}
+.email-section-content label {
+  color: #3c3c3c;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 22px;
+}
+.email-section-header,
+.email-section-header-after {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.email-section-header h3,
+.email-section-header-after h3 {
+  color: #3c3c3c;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.email-section-header .toggle-icon,
+.email-section-header-after .toggle-icon {
+  margin-right: 10px;
+  font-size: 16px;
+  color: #00BAFF;
+  transition: transform 0.3s ease;
+  width: 10px;
+}
+.feedbackcontainer {
+  border: none;
+}
+.feedbackcontainer h3,
+.reasoningcontainer h3,
+.scoringcontainer h3,
+.scenario-section h3,
+.totalscorecontainer h3 {
+  color: #3c3c3c;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.scoringcontainer {
+  border-bottom: 1px solid #e3e8ef;
+  padding-bottom: 30px;
+  margin-bottom: 30px;
+}
+.scoringcontainer .title {
+  color: #717177;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+  display: block;
+  width: 30%;
+}
+.feedbackcontainer p,
+.reasoningcontainer p {
+  color: #000;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px;
+}
+.reasoningcontainer {
+  margin-top: 30px;
+  border-top: 1px solid #e3e8ef;
+  padding-top: 30px;
+}
+.seereasoning,
+.hidereasoning {
+  color: #00baff;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px;
+  cursor: pointer;
+}
+.scoringcontainer .scoretype {
+  border-radius: 100px;
+  color: #fff;
+  text-align: center;
+  font-family: Inter;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px;
+  padding: 3px 10px 3px 10px;
+}
+.scoretype.great,.totalscore.great {
+  background: #35C595;
+}
+.scoretype.good, .totalscore.good {
+  background: #F2A93B;
+}
+.scoretype.poor,.totalscore.poor {
+  background: #F4604B;
+}
+.scoringcontainer .indiscore,
+.totalscorecontainer {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+
+#page-mod-pitchperfect-allsubmissions .indiscore {display: block;}
+
+#page-mod-pitchperfect-allsubmissions .scoringcontainer .title {width: 100%;}
+
+.indiscorecontainer {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.totalscore {
+  border-radius: 100px;
+  color: #fff;
+  text-align: center;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22px;
+  padding: 3px 10px 3px 10px;
+  background: #35c595;
+}
+#page-mod-pitchperfect-submission .topbannerbox .leftbox span, #page-mod-pitchperfect-allsubmissions .topbannerbox .leftbox span{
+  color: #fff;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+#page-mod-pitchperfect-submission .topbannerbox .leftbox h3,#page-mod-pitchperfect-allsubmissions .topbannerbox .leftbox h3 {
+  color: #fff;
+  font-size: 50px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+#page-mod-pitchperfect-submission .topbannerbox .leftbox p,#page-mod-pitchperfect-allsubmissions .topbannerbox .leftbox p {
+  color: #fff;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+#page-mod-pitchperfect-submission .topbannerbox {
+	display: flex;
+    gap: 10px;
+    padding-bottom: 40px;
+    padding-top: 40px !important;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+/* #page-mod-pitchperfect-submission #page-wrapper #page,
+#page-mod-pitchperfect-submission #page.drawers .main-inner,
+#page-mod-pitchperfect-submission #page-wrapper {
+  background-image: url('/mod/pitchperfect/pix/pitchbck.png');
+  background-repeat: no-repeat;
+  background-color: transparent !important;
+  background-size: 100%;
+} */
+#page-mod-pitchperfect-submission #page.drawers div[role=main]{
+
+  background-image: url('/mod/pitchperfect/pix/pitchbck.png');
+  background-repeat: no-repeat;
+  background-color: transparent !important;
+  padding-bottom: 20px;
+  background-size: contain;
+ /*height:460px; reason for this?*/ 
+}
+#page-mod-pitchperfect-allsubmissions #page.drawers div[role=main]{
+
+  background-image: url('/mod/pitchperfect/pix/pitchbck.png');
+  background-repeat: no-repeat;
+  background-color: transparent !important;
+  padding-bottom: 20px;
+  background-size: 100%;
+ /*height:460px; reason for this?*/ 
+}
+
+#page-mod-pitchperfect-submission #page.drawers .main-inner,#page-mod-pitchperfect-allsubmissions #page.drawers .main-inner{max-width:100% !important;padding:0px !important;}
+#page-mod-pitchperfect-submission .loader,#page-mod-pitchperfect-allsubmissions .loader {
+  display: none;
+  width: 100%;
+  height: 150%;
+  background-color: rgba(255, 255, 255, 0.9);
+  position: absolute;
+  z-index: 9999;
+  left: 0;
+  top: 0;
+  text-align: center;
+}
+
+#page-mod-pitchperfect-submission .loading,#page-mod-pitchperfect-allsubmissions .loading {
+  margin: 50px auto;
+  border: 8px solid #ccc;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border-top-color: #00baff;
+  border-left-color: #00baff;
+  animation: spin 1s infinite ease-in;
+}
+#page-mod-pitchperfect-submission #page-header,#page-mod-pitchperfect-submission .activity-header, #page-mod-pitchperfect-submission .secondary-navigation,
+#page-mod-pitchperfect-view .activity-information,#page-mod-pitchperfect-allsubmissions #page-header,#page-mod-pitchperfect-allsubmissions .activity-header, #page-mod-pitchperfect-allsubmissions .secondary-navigation{
+  display: none;
+}
+.pitchsummarybox{
+	width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+}
+.pitchsummarybox .pbox, .pitchsummarybox .sbox{
+	border-radius: 8px;
+    background: #FFFFFF;
+    width: 395px;
+    padding: 20px 23px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.pitchsummarybox .pbox h3, .pitchsummarybox .sbox h3{
+	color: #3C3C3C;
+	font-size: 28px;
+	font-style: normal;
+	font-weight: 600;
+	line-height: 24px;
+}
+.pitchsummarybox .pbox p, .pitchsummarybox .sbox p{
+	color: #3C3C3C;
+	font-size: 15px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: normal;
+}
+.topbannerbox .assignmentinfo a{
+	color: #FFF !important;
+	font-size: 15px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 22px;
+	text-decoration:none;
+}
+.allsubmissionsheader .userdetails img{border-radius:50%;}
+.allsubmissionsheader .userdetails a{
+	display:flex;
+	gap:10px;
+	text-decoration:none;
+}
+.allsubmissionsheader .userdetails .userfullname{
+	color: #FFF;
+	font-size: 15px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 22px;
+}
+.allsubmissionsheader .userdetails .emailid{
+	color: #FFF;
+	font-size: 13px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 20px;
+}
+.allsubmissionsheader .userdetails div{
+	display: flex;
+    flex-direction: column;
+}
+.allsubmissionsheader .userfilter{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+#page-mod-pitchperfect-allsubmissions [data-region="user-selector"] select {
+    margin-bottom: 0;
+}
+
+#page-mod-pitchperfect-allsubmissions [data-region="user-selector"] .alignment {
+    /* float: right; */
+    /* width: 320px; */
+    text-align: center;
+    margin-top: 7px;
+}
+
+#page-mod-pitchperfect-allsubmissions [data-region="user-selector"] [data-action="previous-user"],
+#page-mod-pitchperfect-allsubmissions [data-region="user-selector"] [data-action="next-user"] {
+    font-size: 26px;
+}
+
+#page-mod-pitchperfect-allsubmissions [data-region="user-selector"] [data-action="next-user"] {
+    margin-left: -10px;
+}
+
+#page-mod-pitchperfect-allsubmissions [data-region="user-selector"] .alignment input {
+    margin-bottom: 5px;
+}
+
+#page-mod-pitchperfect-allsubmissions [data-region="user-selector"] .alignment .form-autocomplete-downarrow {
+    top: 0;
+}
+
+#page-mod-pitchperfect-allsubmissions [data-region="user-selector"] .form-autocomplete-selection {
+    display: none;
+}
+
+#page-mod-pitchperfect-allsubmissions [data-region="user-selector"] .form-autocomplete-suggestions {
+	min-width:230px;
+    text-align: left;
+	/* margin-left: 40px; */
+    background: #FFFFFF;
+    border: 1px solid #E5F0F8;
+    box-shadow: 0px 8px 24px rgb(61 72 75 / 10%);
+    border-radius: 8px;
+}
+#page-mod-pitchperfect-allsubmissions .form-autocomplete-selection+input.form-control{
+	width: 230px;
+}
+#page-mod-pitchperfect-allsubmissions [data-region="user-filters"] {
+    border: 1px solid #FFF !important;
+    height: 40px !important;
+    border-radius: 8px;
+    margin-top: -3px;
+	
+display: inline-block;
+    font-weight: 400;
+    color: #526069;
+    text-align: center;
+    vertical-align: middle;
+    user-select: none;
+    background-color: transparent;
+    border: 1px solid transparent;
+    padding: .429rem 1rem;
+    font-size: .9375rem;
+    line-height: 1.57142857;
+    border-radius: .215rem;
+    transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+#page-mod-pitchperfect-allsubmissions [data-region="user-filters"] i {
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 22px;
+    text-align: center;
+    color: #FFF;
+}
+#page-mod-pitchperfect-allsubmissions [data-region="configure-filters"] {
+    display: none;
+    text-align: left;
+    width: 480px;
+    border-radius: 6px;
+    position: absolute;
+    margin-top: 100px;
+    margin-left: 0px;
+    z-index: 1;
+}
+
+#page-mod-pitchperfect-allsubmissions [data-region="configure-filters"]::before,
+#page-mod-pitchperfect-allsubmissions [data-region="configure-filters"]::after {
+	display:none !important;						 
+    position: absolute;
+    left: auto;
+    display: inline-block;
+    content: '';
+    border-style: solid;
+    border-color: transparent;
+    border-top: none;
+}
+
+#page-mod-pitchperfect-allsubmissions [data-region="configure-filters"]::before {
+    top: -7px;
+    right: 12px;
+    border-width: 7px;
+    border-bottom-color: rgba(0, 0, 0, 0.2);
+}
+
+#page-mod-pitchperfect-allsubmissions [data-region="configure-filters"]::after {
+    top: -6px;
+    right: 13px;
+    border-width: 6px;
+    border-bottom-color: #fff;
+}
+
+#page-mod-pitchperfect-allsubmissions .alignment [data-region="configure-filters"] input {
+    margin-bottom: 0;
+}
+#page-mod-pitchperfect-allsubmissions .userfilter .loading-icon{display:none !important;}
+#page-mod-pitchperfect-allsubmissions .subheader{
+	display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+#page-mod-pitchperfect-allsubmissions .topbannerbox{
+    background: #3577AF;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+    height: 99px;
+    padding-top: 18px;
+    padding-bottom: 18px;
+}
+#page-mod-pitchperfect-allsubmissions .studentsubmissionafter {
+	margin-top: 80px;
+}
+#page-mod-pitchperfect-allsubmissions .nouser{font-size:15px;color:#FFFFFF;}
+#page-mod-pitchperfect-allsubmissions .nouserincontainer{font-size:15px;}
+.reasoningcontainer .totalscorecontainer h3{
+	color: #000;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+}
+.jconfirm.delete_sub .btn-cancel,.jconfirm.delete_sub .btn-confirm{text-transform:capitalize !important; font-weight:400 !important;}
+.jconfirm.delete_sub .btn-cancel{
+	background: none !important;
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 20px !important;
+    text-align: center !important;
+    border: 1px solid #00BAFF !important;
+    border-radius: 8px !important;
+    color: #00baff !important;
+}
+.delete_sub .jconfirm-title{
+	color: #3577AF;
+	font-size: 24px;
+	font-style: normal;
+	font-weight: 400;
+	line-height: 30px;
+}
+.attach-file-list{
+	list-style: none;
+    padding: 0px;
+}
+.pitchperfect-file{
+	gap: 8px;
+    display: flex;
+    align-items: center;
+}
+.pitchperfect-file a{
+	color: #3C3C3C !important;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-skip-ink: none;
+    text-decoration-thickness: auto;
+    text-underline-offset: auto;
+    text-underline-position: from-font;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+#analyzing {width: 700px; margin: 0 auto; color: rgba(29, 45, 68, 1)}
+.delete_sub .jconfirm-buttons{padding-bottom:0px !important;}
+.delete_sub .jconfirm-box{padding:30px !important;}
+
+
+
+@media (max-width: 1250px) {
+  
+#page-mod-pitchperfect-submission #page.drawers div[role=main]  {padding: 0 20px 20px 20px;}
+#page-mod-pitchperfect-allsubmissions .allsubmissionsheader {padding: 20px; display: block; height: auto;}
+#page-mod-pitchperfect-allsubmissions .studentsubmissionafter {margin: 20px;}
+}
+
+@media (max-width: 1100px) {
+
+  .email-section {width: 60%;}
+  .scenario-section {width: 38%}
+}
+
+
+@media (max-width: 1000px) {
+
+  .email-section {width: 100%; }
+  .scenario-section {width: 100%;margin-top: 40px; border: none;}
+  .studentsubmissionbefore .container, .studentsubmissionafter .container {display: block; overflow: auto;}
+  #page-mod-pitchperfect-allsubmissions .subheader  {display: block; width: 100%;}
+  .allsubmissionsheader .assignmentinfo, 
+  .allsubmissionsheader .userdetails, 
+  .allsubmissionsheader .userfilter
+  {width: 100%; display: block;}
+
+  .allsubmissionsheader .assignmentinfo {margin-bottom: 18px;}
+  .allsubmissionsheader .assignmentinfo a {font-size: 15px;}
+.allsubmissionsheader .userdetails .userfullname  {font-size: 40px;         line-height: 37px; margin: 8px 0 0px 0;}
+.allsubmissionsheader .userfilter {margin-top: 20px;}
+#page-mod-pitchperfect-allsubmissions .form-autocomplete-selection+input.form-control {width: 90%;}
+#page-mod-pitchperfect-allsubmissions [data-region="user-filters"] {width: 90%; margin: 12px 15px;}
+
+}
+
+@media (max-width: 700px) {
+
+  #page-mod-pitchperfect-submission #page.drawers div[role=main] {background-size: 100% 15%;}
+
+}
